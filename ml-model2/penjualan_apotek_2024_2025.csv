@@ -1,0 +1,1742 @@
+tanggal,nama_obat,jumlah
+2024-01-01,Antasida,1
+2024-01-01,Ibuprofen,5
+2024-01-01,Paracetamol,8
+2024-01-02,Amoxicillin,12
+2024-01-02,Ibuprofen,1
+2024-01-02,Paracetamol,3
+2024-01-03,Amoxicillin,1
+2024-01-03,Ibuprofen,5
+2024-01-03,Paracetamol,1
+2024-01-03,Vitamin C,2
+2024-01-04,Amoxicillin,4
+2024-01-04,Antasida,3
+2024-01-04,Ibuprofen,8
+2024-01-05,Amoxicillin,3
+2024-01-05,Antasida,8
+2024-01-05,Ibuprofen,6
+2024-01-05,Paracetamol,1
+2024-01-05,Vitamin C,2
+2024-01-06,Amoxicillin,4
+2024-01-06,Antasida,2
+2024-01-06,Paracetamol,13
+2024-01-07,Amoxicillin,4
+2024-01-07,Ibuprofen,4
+2024-01-07,Paracetamol,3
+2024-01-07,Vitamin C,14
+2024-01-08,Antasida,5
+2024-01-08,Ibuprofen,3
+2024-01-08,Paracetamol,3
+2024-01-08,Vitamin C,6
+2024-01-10,Amoxicillin,6
+2024-01-10,Antasida,3
+2024-01-10,Ibuprofen,4
+2024-01-10,Paracetamol,5
+2024-01-10,Vitamin C,15
+2024-01-11,Vitamin C,1
+2024-01-12,Amoxicillin,3
+2024-01-12,Antasida,4
+2024-01-12,Ibuprofen,1
+2024-01-12,Vitamin C,6
+2024-01-13,Antasida,2
+2024-01-13,Ibuprofen,5
+2024-01-13,Paracetamol,3
+2024-01-13,Vitamin C,4
+2024-01-14,Antasida,1
+2024-01-14,Ibuprofen,4
+2024-01-14,Vitamin C,4
+2024-01-15,Ibuprofen,3
+2024-01-16,Amoxicillin,6
+2024-01-16,Antasida,3
+2024-01-16,Ibuprofen,4
+2024-01-17,Antasida,5
+2024-01-18,Antasida,7
+2024-01-18,Ibuprofen,7
+2024-01-18,Paracetamol,1
+2024-01-18,Vitamin C,1
+2024-01-19,Amoxicillin,1
+2024-01-19,Antasida,4
+2024-01-19,Paracetamol,3
+2024-01-19,Vitamin C,7
+2024-01-20,Amoxicillin,2
+2024-01-20,Antasida,1
+2024-01-20,Vitamin C,5
+2024-01-21,Antasida,2
+2024-01-21,Paracetamol,5
+2024-01-21,Vitamin C,3
+2024-01-22,Amoxicillin,2
+2024-01-22,Antasida,4
+2024-01-22,Ibuprofen,3
+2024-01-22,Vitamin C,6
+2024-01-23,Vitamin C,7
+2024-01-24,Amoxicillin,3
+2024-01-24,Antasida,3
+2024-01-24,Ibuprofen,8
+2024-01-24,Vitamin C,3
+2024-01-25,Amoxicillin,1
+2024-01-25,Antasida,4
+2024-01-26,Amoxicillin,6
+2024-01-26,Antasida,6
+2024-01-26,Paracetamol,3
+2024-01-26,Vitamin C,2
+2024-01-27,Antasida,1
+2024-01-27,Ibuprofen,4
+2024-01-27,Paracetamol,6
+2024-01-27,Vitamin C,4
+2024-01-28,Antasida,1
+2024-01-28,Paracetamol,6
+2024-01-28,Vitamin C,3
+2024-01-29,Amoxicillin,3
+2024-01-29,Antasida,2
+2024-01-29,Ibuprofen,2
+2024-01-29,Vitamin C,3
+2024-01-30,Paracetamol,2
+2024-01-30,Vitamin C,6
+2024-01-31,Amoxicillin,4
+2024-01-31,Antasida,1
+2024-01-31,Ibuprofen,1
+2024-01-31,Paracetamol,6
+2024-01-31,Vitamin C,7
+2024-02-01,Amoxicillin,14
+2024-02-01,Antasida,12
+2024-02-01,Ibuprofen,6
+2024-02-01,Paracetamol,4
+2024-02-01,Vitamin C,5
+2024-02-02,Amoxicillin,1
+2024-02-02,Antasida,3
+2024-02-02,Ibuprofen,1
+2024-02-02,Paracetamol,1
+2024-02-02,Vitamin C,5
+2024-02-03,Amoxicillin,4
+2024-02-03,Paracetamol,2
+2024-02-03,Vitamin C,13
+2024-02-04,Amoxicillin,6
+2024-02-04,Antasida,3
+2024-02-04,Ibuprofen,4
+2024-02-04,Paracetamol,5
+2024-02-04,Vitamin C,2
+2024-02-05,Vitamin C,1
+2024-02-06,Amoxicillin,5
+2024-02-06,Antasida,7
+2024-02-06,Ibuprofen,4
+2024-02-06,Paracetamol,3
+2024-02-06,Vitamin C,1
+2024-02-07,Amoxicillin,6
+2024-02-07,Vitamin C,4
+2024-02-08,Ibuprofen,1
+2024-02-09,Amoxicillin,3
+2024-02-09,Antasida,4
+2024-02-09,Ibuprofen,11
+2024-02-09,Paracetamol,5
+2024-02-09,Vitamin C,2
+2024-02-10,Antasida,4
+2024-02-10,Paracetamol,3
+2024-02-10,Vitamin C,1
+2024-02-11,Amoxicillin,2
+2024-02-11,Vitamin C,3
+2024-02-12,Ibuprofen,2
+2024-02-12,Paracetamol,2
+2024-02-12,Vitamin C,8
+2024-02-13,Amoxicillin,5
+2024-02-13,Paracetamol,1
+2024-02-13,Vitamin C,1
+2024-02-14,Antasida,4
+2024-02-15,Amoxicillin,3
+2024-02-15,Antasida,7
+2024-02-15,Paracetamol,2
+2024-02-15,Vitamin C,4
+2024-02-16,Amoxicillin,1
+2024-02-16,Ibuprofen,5
+2024-02-16,Paracetamol,3
+2024-02-16,Vitamin C,6
+2024-02-17,Antasida,5
+2024-02-17,Paracetamol,1
+2024-02-17,Vitamin C,5
+2024-02-18,Amoxicillin,4
+2024-02-18,Ibuprofen,4
+2024-02-18,Vitamin C,1
+2024-02-19,Amoxicillin,3
+2024-02-19,Ibuprofen,1
+2024-02-20,Antasida,1
+2024-02-20,Ibuprofen,4
+2024-02-21,Vitamin C,3
+2024-02-22,Amoxicillin,9
+2024-02-22,Paracetamol,11
+2024-02-22,Vitamin C,6
+2024-02-23,Amoxicillin,3
+2024-02-23,Ibuprofen,5
+2024-02-23,Paracetamol,1
+2024-02-23,Vitamin C,2
+2024-02-24,Amoxicillin,3
+2024-02-24,Paracetamol,1
+2024-02-24,Vitamin C,2
+2024-02-25,Amoxicillin,3
+2024-02-25,Antasida,13
+2024-02-25,Ibuprofen,2
+2024-02-25,Vitamin C,1
+2024-02-26,Amoxicillin,2
+2024-02-26,Antasida,5
+2024-02-26,Ibuprofen,3
+2024-02-26,Vitamin C,3
+2024-02-27,Amoxicillin,4
+2024-02-27,Antasida,10
+2024-02-27,Ibuprofen,8
+2024-02-27,Paracetamol,6
+2024-02-28,Amoxicillin,4
+2024-02-28,Antasida,7
+2024-02-28,Ibuprofen,1
+2024-02-28,Paracetamol,2
+2024-02-28,Vitamin C,4
+2024-02-29,Ibuprofen,4
+2024-02-29,Paracetamol,5
+2024-02-29,Vitamin C,4
+2024-03-01,Amoxicillin,3
+2024-03-01,Antasida,1
+2024-03-01,Ibuprofen,1
+2024-03-01,Paracetamol,3
+2024-03-01,Vitamin C,1
+2024-03-02,Amoxicillin,3
+2024-03-02,Antasida,6
+2024-03-02,Ibuprofen,8
+2024-03-02,Vitamin C,1
+2024-03-03,Ibuprofen,10
+2024-03-03,Paracetamol,4
+2024-03-03,Vitamin C,3
+2024-03-04,Paracetamol,2
+2024-03-04,Vitamin C,9
+2024-03-05,Amoxicillin,5
+2024-03-05,Antasida,1
+2024-03-05,Paracetamol,3
+2024-03-05,Vitamin C,1
+2024-03-06,Paracetamol,6
+2024-03-06,Vitamin C,2
+2024-03-07,Amoxicillin,6
+2024-03-07,Antasida,5
+2024-03-07,Vitamin C,5
+2024-03-08,Amoxicillin,5
+2024-03-08,Antasida,1
+2024-03-08,Ibuprofen,4
+2024-03-08,Paracetamol,3
+2024-03-08,Vitamin C,2
+2024-03-09,Amoxicillin,4
+2024-03-09,Ibuprofen,3
+2024-03-09,Paracetamol,4
+2024-03-10,Amoxicillin,5
+2024-03-10,Antasida,16
+2024-03-10,Ibuprofen,1
+2024-03-10,Vitamin C,6
+2024-03-11,Amoxicillin,7
+2024-03-11,Antasida,1
+2024-03-11,Paracetamol,1
+2024-03-11,Vitamin C,2
+2024-03-12,Antasida,5
+2024-03-12,Ibuprofen,1
+2024-03-13,Amoxicillin,8
+2024-03-13,Antasida,5
+2024-03-13,Paracetamol,3
+2024-03-14,Amoxicillin,4
+2024-03-14,Paracetamol,4
+2024-03-14,Vitamin C,1
+2024-03-15,Antasida,5
+2024-03-15,Ibuprofen,11
+2024-03-15,Vitamin C,3
+2024-03-16,Amoxicillin,2
+2024-03-16,Antasida,3
+2024-03-16,Ibuprofen,1
+2024-03-16,Paracetamol,4
+2024-03-17,Amoxicillin,7
+2024-03-17,Paracetamol,1
+2024-03-17,Vitamin C,3
+2024-03-18,Amoxicillin,5
+2024-03-18,Antasida,4
+2024-03-18,Ibuprofen,3
+2024-03-18,Paracetamol,8
+2024-03-18,Vitamin C,2
+2024-03-19,Ibuprofen,1
+2024-03-19,Paracetamol,6
+2024-03-19,Vitamin C,4
+2024-03-20,Vitamin C,5
+2024-03-21,Amoxicillin,5
+2024-03-21,Antasida,3
+2024-03-21,Ibuprofen,6
+2024-03-21,Vitamin C,1
+2024-03-22,Amoxicillin,8
+2024-03-22,Antasida,3
+2024-03-22,Paracetamol,3
+2024-03-23,Amoxicillin,5
+2024-03-23,Antasida,4
+2024-03-23,Ibuprofen,6
+2024-03-23,Paracetamol,6
+2024-03-24,Amoxicillin,4
+2024-03-24,Ibuprofen,4
+2024-03-24,Vitamin C,4
+2024-03-25,Ibuprofen,4
+2024-03-25,Paracetamol,1
+2024-03-25,Vitamin C,2
+2024-03-26,Amoxicillin,1
+2024-03-26,Ibuprofen,1
+2024-03-27,Antasida,3
+2024-03-27,Ibuprofen,2
+2024-03-27,Vitamin C,4
+2024-03-28,Amoxicillin,12
+2024-03-28,Antasida,4
+2024-03-28,Ibuprofen,2
+2024-03-28,Paracetamol,2
+2024-03-29,Antasida,6
+2024-03-29,Paracetamol,2
+2024-03-29,Vitamin C,1
+2024-03-30,Amoxicillin,5
+2024-03-30,Antasida,3
+2024-03-30,Ibuprofen,3
+2024-03-31,Antasida,1
+2024-03-31,Ibuprofen,1
+2024-03-31,Paracetamol,2
+2024-03-31,Vitamin C,3
+2024-04-01,Ibuprofen,2
+2024-04-01,Paracetamol,3
+2024-04-01,Vitamin C,10
+2024-04-02,Amoxicillin,4
+2024-04-02,Antasida,4
+2024-04-02,Ibuprofen,3
+2024-04-02,Paracetamol,2
+2024-04-03,Amoxicillin,5
+2024-04-03,Antasida,6
+2024-04-03,Ibuprofen,14
+2024-04-03,Paracetamol,6
+2024-04-03,Vitamin C,5
+2024-04-04,Antasida,2
+2024-04-04,Ibuprofen,8
+2024-04-04,Paracetamol,9
+2024-04-04,Vitamin C,9
+2024-04-05,Antasida,4
+2024-04-05,Paracetamol,1
+2024-04-05,Vitamin C,2
+2024-04-06,Ibuprofen,1
+2024-04-07,Amoxicillin,4
+2024-04-07,Antasida,1
+2024-04-07,Paracetamol,1
+2024-04-08,Amoxicillin,3
+2024-04-08,Paracetamol,5
+2024-04-08,Vitamin C,3
+2024-04-09,Antasida,6
+2024-04-09,Paracetamol,18
+2024-04-09,Vitamin C,1
+2024-04-10,Amoxicillin,3
+2024-04-10,Ibuprofen,1
+2024-04-10,Vitamin C,4
+2024-04-11,Amoxicillin,4
+2024-04-11,Ibuprofen,2
+2024-04-11,Paracetamol,7
+2024-04-12,Amoxicillin,2
+2024-04-12,Antasida,5
+2024-04-12,Ibuprofen,9
+2024-04-12,Vitamin C,2
+2024-04-13,Amoxicillin,1
+2024-04-13,Antasida,5
+2024-04-13,Paracetamol,6
+2024-04-13,Vitamin C,6
+2024-04-14,Amoxicillin,5
+2024-04-14,Paracetamol,4
+2024-04-15,Amoxicillin,10
+2024-04-15,Antasida,3
+2024-04-15,Ibuprofen,14
+2024-04-15,Paracetamol,2
+2024-04-15,Vitamin C,2
+2024-04-16,Amoxicillin,5
+2024-04-16,Antasida,4
+2024-04-16,Ibuprofen,5
+2024-04-16,Vitamin C,7
+2024-04-17,Antasida,6
+2024-04-17,Ibuprofen,2
+2024-04-17,Paracetamol,8
+2024-04-18,Ibuprofen,13
+2024-04-18,Paracetamol,3
+2024-04-19,Amoxicillin,4
+2024-04-19,Vitamin C,2
+2024-04-20,Ibuprofen,4
+2024-04-20,Paracetamol,3
+2024-04-21,Antasida,3
+2024-04-21,Paracetamol,1
+2024-04-22,Amoxicillin,5
+2024-04-22,Antasida,4
+2024-04-22,Ibuprofen,9
+2024-04-22,Paracetamol,10
+2024-04-22,Vitamin C,5
+2024-04-23,Amoxicillin,2
+2024-04-23,Antasida,4
+2024-04-23,Ibuprofen,4
+2024-04-23,Paracetamol,4
+2024-04-23,Vitamin C,3
+2024-04-24,Amoxicillin,2
+2024-04-24,Ibuprofen,13
+2024-04-24,Paracetamol,3
+2024-04-24,Vitamin C,8
+2024-04-25,Ibuprofen,9
+2024-04-25,Paracetamol,9
+2024-04-25,Vitamin C,4
+2024-04-26,Amoxicillin,4
+2024-04-26,Paracetamol,3
+2024-04-26,Vitamin C,1
+2024-04-27,Amoxicillin,2
+2024-04-27,Ibuprofen,4
+2024-04-27,Vitamin C,2
+2024-04-28,Amoxicillin,7
+2024-04-28,Ibuprofen,3
+2024-04-29,Amoxicillin,3
+2024-04-29,Antasida,1
+2024-04-29,Ibuprofen,1
+2024-04-29,Paracetamol,2
+2024-04-29,Vitamin C,1
+2024-04-30,Amoxicillin,11
+2024-04-30,Antasida,5
+2024-04-30,Ibuprofen,1
+2024-05-01,Amoxicillin,14
+2024-05-01,Ibuprofen,4
+2024-05-01,Vitamin C,2
+2024-05-02,Amoxicillin,2
+2024-05-02,Antasida,1
+2024-05-02,Ibuprofen,3
+2024-05-02,Paracetamol,3
+2024-05-02,Vitamin C,1
+2024-05-03,Paracetamol,3
+2025-01-01,Paracetamol,9
+2025-01-01,Ibuprofen,4
+2025-01-01,Amoxicillin,5
+2025-01-01,Antasida,3
+2025-01-01,Vitamin C,6
+2025-01-02,Paracetamol,12
+2025-01-02,Ibuprofen,7
+2025-01-02,Amoxicillin,6
+2025-01-02,Antasida,2
+2025-01-02,Vitamin C,8
+2025-01-03,Paracetamol,7
+2025-01-03,Ibuprofen,4
+2025-01-03,Amoxicillin,3
+2025-01-03,Antasida,1
+2025-01-03,Vitamin C,4
+2025-01-04,Paracetamol,7
+2025-01-04,Ibuprofen,2
+2025-01-04,Amoxicillin,4
+2025-01-04,Vitamin C,4
+2025-01-06,Paracetamol,8
+2025-01-06,Ibuprofen,10
+2025-01-06,Amoxicillin,4
+2025-01-06,Antasida,3
+2025-01-07,Paracetamol,7
+2025-01-07,Ibuprofen,5
+2025-01-07,Amoxicillin,5
+2025-01-07,Vitamin C,5
+2025-01-08,Paracetamol,11
+2025-01-08,Ibuprofen,3
+2025-01-08,Amoxicillin,2
+2025-01-08,Vitamin C,5
+2025-01-09,Paracetamol,11
+2025-01-09,Ibuprofen,5
+2025-01-09,Amoxicillin,2
+2025-01-09,Vitamin C,7
+2025-01-10,Paracetamol,6
+2025-01-10,Ibuprofen,6
+2025-01-10,Amoxicillin,1
+2025-01-10,Antasida,1
+2025-01-10,Vitamin C,4
+2025-01-11,Paracetamol,11
+2025-01-11,Ibuprofen,6
+2025-01-11,Amoxicillin,3
+2025-01-11,Antasida,2
+2025-01-11,Vitamin C,3
+2025-01-13,Paracetamol,8
+2025-01-13,Ibuprofen,6
+2025-01-13,Amoxicillin,7
+2025-01-13,Vitamin C,6
+2025-01-14,Paracetamol,7
+2025-01-14,Ibuprofen,7
+2025-01-14,Amoxicillin,3
+2025-01-14,Antasida,1
+2025-01-14,Vitamin C,5
+2025-01-15,Ibuprofen,5
+2025-01-15,Amoxicillin,4
+2025-01-15,Antasida,2
+2025-01-15,Vitamin C,5
+2025-01-16,Paracetamol,12
+2025-01-16,Ibuprofen,8
+2025-01-16,Amoxicillin,3
+2025-01-16,Antasida,2
+2025-01-16,Vitamin C,4
+2025-01-17,Paracetamol,6
+2025-01-17,Antasida,4
+2025-01-17,Vitamin C,6
+2025-01-18,Paracetamol,7
+2025-01-18,Amoxicillin,3
+2025-01-18,Antasida,2
+2025-01-18,Vitamin C,4
+2025-01-20,Paracetamol,11
+2025-01-20,Ibuprofen,10
+2025-01-20,Amoxicillin,4
+2025-01-20,Vitamin C,5
+2025-01-21,Paracetamol,3
+2025-01-21,Amoxicillin,6
+2025-01-21,Antasida,2
+2025-01-21,Vitamin C,6
+2025-01-22,Paracetamol,11
+2025-01-22,Ibuprofen,3
+2025-01-22,Amoxicillin,5
+2025-01-22,Antasida,2
+2025-01-22,Vitamin C,9
+2025-01-23,Paracetamol,6
+2025-01-23,Amoxicillin,3
+2025-01-24,Paracetamol,11
+2025-01-24,Ibuprofen,8
+2025-01-24,Amoxicillin,4
+2025-01-24,Antasida,2
+2025-01-24,Vitamin C,9
+2025-01-25,Paracetamol,6
+2025-01-25,Ibuprofen,5
+2025-01-25,Amoxicillin,2
+2025-01-25,Antasida,2
+2025-01-27,Paracetamol,10
+2025-01-27,Ibuprofen,4
+2025-01-27,Amoxicillin,5
+2025-01-27,Antasida,3
+2025-01-28,Paracetamol,9
+2025-01-28,Ibuprofen,6
+2025-01-28,Amoxicillin,2
+2025-01-28,Antasida,2
+2025-01-28,Vitamin C,5
+2025-01-29,Paracetamol,6
+2025-01-29,Ibuprofen,4
+2025-01-29,Amoxicillin,6
+2025-01-29,Antasida,5
+2025-01-29,Vitamin C,5
+2025-01-30,Paracetamol,7
+2025-01-30,Ibuprofen,4
+2025-01-30,Vitamin C,4
+2025-01-31,Paracetamol,6
+2025-01-31,Ibuprofen,7
+2025-01-31,Vitamin C,12
+2025-02-01,Paracetamol,9
+2025-02-01,Ibuprofen,3
+2025-02-01,Amoxicillin,2
+2025-02-01,Vitamin C,4
+2025-02-03,Paracetamol,8
+2025-02-03,Ibuprofen,6
+2025-02-03,Amoxicillin,4
+2025-02-03,Vitamin C,6
+2025-02-04,Paracetamol,15
+2025-02-04,Ibuprofen,4
+2025-02-04,Amoxicillin,3
+2025-02-04,Antasida,5
+2025-02-04,Vitamin C,4
+2025-02-05,Ibuprofen,5
+2025-02-05,Amoxicillin,3
+2025-02-05,Antasida,2
+2025-02-05,Vitamin C,3
+2025-02-06,Paracetamol,11
+2025-02-06,Ibuprofen,4
+2025-02-06,Amoxicillin,5
+2025-02-06,Antasida,1
+2025-02-06,Vitamin C,10
+2025-02-07,Paracetamol,8
+2025-02-07,Ibuprofen,7
+2025-02-07,Amoxicillin,4
+2025-02-08,Paracetamol,7
+2025-02-08,Ibuprofen,7
+2025-02-08,Amoxicillin,4
+2025-02-08,Antasida,1
+2025-02-08,Vitamin C,5
+2025-02-10,Paracetamol,10
+2025-02-10,Ibuprofen,10
+2025-02-10,Amoxicillin,3
+2025-02-10,Vitamin C,5
+2025-02-11,Paracetamol,7
+2025-02-11,Ibuprofen,5
+2025-02-11,Amoxicillin,5
+2025-02-11,Antasida,4
+2025-02-11,Vitamin C,5
+2025-02-12,Paracetamol,7
+2025-02-12,Ibuprofen,8
+2025-02-12,Antasida,2
+2025-02-12,Vitamin C,7
+2025-02-13,Paracetamol,12
+2025-02-13,Ibuprofen,3
+2025-02-13,Amoxicillin,7
+2025-02-13,Antasida,1
+2025-02-13,Vitamin C,7
+2025-02-14,Paracetamol,16
+2025-02-14,Ibuprofen,3
+2025-02-14,Amoxicillin,5
+2025-02-14,Vitamin C,6
+2025-02-15,Paracetamol,6
+2025-02-15,Ibuprofen,5
+2025-02-15,Amoxicillin,3
+2025-02-15,Vitamin C,3
+2025-02-17,Paracetamol,10
+2025-02-17,Antasida,1
+2025-02-17,Vitamin C,4
+2025-02-18,Paracetamol,13
+2025-02-18,Ibuprofen,8
+2025-02-18,Amoxicillin,6
+2025-02-18,Antasida,3
+2025-02-19,Paracetamol,9
+2025-02-19,Ibuprofen,4
+2025-02-19,Amoxicillin,9
+2025-02-19,Antasida,4
+2025-02-20,Ibuprofen,3
+2025-02-20,Amoxicillin,3
+2025-02-20,Antasida,3
+2025-02-20,Vitamin C,3
+2025-02-21,Paracetamol,7
+2025-02-21,Ibuprofen,5
+2025-02-21,Amoxicillin,5
+2025-02-21,Antasida,1
+2025-02-21,Vitamin C,4
+2025-02-22,Paracetamol,7
+2025-02-22,Ibuprofen,4
+2025-02-22,Antasida,2
+2025-02-24,Paracetamol,6
+2025-02-24,Ibuprofen,4
+2025-02-24,Amoxicillin,4
+2025-02-24,Antasida,2
+2025-02-24,Vitamin C,6
+2025-02-25,Paracetamol,6
+2025-02-25,Ibuprofen,5
+2025-02-25,Amoxicillin,5
+2025-02-25,Antasida,2
+2025-02-25,Vitamin C,8
+2025-02-26,Paracetamol,9
+2025-02-26,Ibuprofen,2
+2025-02-26,Amoxicillin,3
+2025-02-26,Vitamin C,7
+2025-02-27,Paracetamol,8
+2025-02-27,Ibuprofen,6
+2025-02-27,Amoxicillin,10
+2025-02-27,Antasida,2
+2025-02-27,Vitamin C,10
+2025-02-28,Paracetamol,7
+2025-02-28,Ibuprofen,7
+2025-02-28,Amoxicillin,4
+2025-02-28,Antasida,5
+2025-03-01,Ibuprofen,2
+2025-03-01,Amoxicillin,2
+2025-03-01,Antasida,1
+2025-03-03,Paracetamol,7
+2025-03-03,Ibuprofen,11
+2025-03-03,Amoxicillin,1
+2025-03-03,Antasida,2
+2025-03-03,Vitamin C,2
+2025-03-04,Paracetamol,5
+2025-03-04,Ibuprofen,7
+2025-03-04,Antasida,2
+2025-03-04,Vitamin C,3
+2025-03-05,Paracetamol,6
+2025-03-05,Ibuprofen,5
+2025-03-05,Amoxicillin,1
+2025-03-05,Vitamin C,5
+2025-03-06,Paracetamol,8
+2025-03-06,Ibuprofen,2
+2025-03-06,Amoxicillin,7
+2025-03-06,Antasida,2
+2025-03-06,Vitamin C,1
+2025-03-07,Paracetamol,7
+2025-03-07,Ibuprofen,3
+2025-03-07,Amoxicillin,3
+2025-03-07,Antasida,1
+2025-03-07,Vitamin C,4
+2025-03-08,Paracetamol,5
+2025-03-08,Ibuprofen,3
+2025-03-08,Amoxicillin,1
+2025-03-08,Antasida,1
+2025-03-08,Vitamin C,4
+2025-03-10,Paracetamol,5
+2025-03-10,Ibuprofen,10
+2025-03-10,Amoxicillin,3
+2025-03-10,Antasida,1
+2025-03-10,Vitamin C,7
+2025-03-11,Paracetamol,8
+2025-03-11,Ibuprofen,5
+2025-03-11,Amoxicillin,1
+2025-03-11,Antasida,1
+2025-03-12,Paracetamol,8
+2025-03-12,Ibuprofen,2
+2025-03-12,Antasida,2
+2025-03-12,Vitamin C,7
+2025-03-13,Paracetamol,5
+2025-03-13,Ibuprofen,5
+2025-03-14,Paracetamol,1
+2025-03-14,Ibuprofen,3
+2025-03-14,Amoxicillin,2
+2025-03-14,Antasida,1
+2025-03-14,Vitamin C,9
+2025-03-15,Paracetamol,2
+2025-03-15,Ibuprofen,3
+2025-03-15,Amoxicillin,2
+2025-03-15,Antasida,2
+2025-03-17,Paracetamol,4
+2025-03-17,Vitamin C,7
+2025-03-18,Paracetamol,7
+2025-03-18,Ibuprofen,2
+2025-03-19,Paracetamol,5
+2025-03-19,Ibuprofen,5
+2025-03-19,Amoxicillin,2
+2025-03-19,Antasida,2
+2025-03-20,Paracetamol,5
+2025-03-20,Ibuprofen,5
+2025-03-20,Antasida,2
+2025-03-20,Vitamin C,4
+2025-03-21,Paracetamol,5
+2025-03-21,Ibuprofen,7
+2025-03-21,Amoxicillin,1
+2025-03-21,Antasida,1
+2025-03-21,Vitamin C,7
+2025-03-22,Paracetamol,8
+2025-03-22,Amoxicillin,1
+2025-03-22,Antasida,1
+2025-03-22,Vitamin C,3
+2025-03-24,Ibuprofen,4
+2025-03-24,Antasida,3
+2025-03-25,Paracetamol,10
+2025-03-25,Amoxicillin,1
+2025-03-25,Antasida,3
+2025-03-25,Vitamin C,6
+2025-03-26,Paracetamol,5
+2025-03-26,Ibuprofen,3
+2025-03-26,Amoxicillin,2
+2025-03-26,Antasida,1
+2025-03-26,Vitamin C,5
+2025-03-27,Paracetamol,8
+2025-03-27,Ibuprofen,4
+2025-03-27,Amoxicillin,3
+2025-03-27,Antasida,4
+2025-03-28,Paracetamol,5
+2025-03-28,Ibuprofen,6
+2025-03-28,Amoxicillin,3
+2025-03-28,Antasida,1
+2025-03-28,Vitamin C,5
+2025-03-29,Paracetamol,8
+2025-03-29,Ibuprofen,3
+2025-03-29,Amoxicillin,2
+2025-03-29,Antasida,2
+2025-03-29,Vitamin C,5
+2025-03-31,Paracetamol,3
+2025-03-31,Ibuprofen,3
+2025-03-31,Amoxicillin,1
+2025-03-31,Antasida,1
+2025-03-31,Vitamin C,3
+2025-04-01,Paracetamol,1
+2025-04-01,Ibuprofen,4
+2025-04-01,Amoxicillin,1
+2025-04-01,Vitamin C,1
+2025-04-02,Paracetamol,3
+2025-04-02,Ibuprofen,4
+2025-04-02,Amoxicillin,2
+2025-04-02,Antasida,2
+2025-04-02,Vitamin C,1
+2025-04-03,Paracetamol,1
+2025-04-03,Ibuprofen,2
+2025-04-03,Amoxicillin,1
+2025-04-03,Antasida,2
+2025-04-03,Vitamin C,1
+2025-04-04,Paracetamol,1
+2025-04-04,Ibuprofen,1
+2025-04-04,Amoxicillin,2
+2025-04-04,Vitamin C,1
+2025-04-05,Paracetamol,1
+2025-04-05,Ibuprofen,2
+2025-04-05,Amoxicillin,1
+2025-04-05,Antasida,1
+2025-04-05,Vitamin C,1
+2025-04-07,Paracetamol,5
+2025-04-07,Ibuprofen,1
+2025-04-07,Amoxicillin,1
+2025-04-07,Antasida,2
+2025-04-07,Vitamin C,2
+2025-04-08,Paracetamol,7
+2025-04-08,Ibuprofen,6
+2025-04-08,Amoxicillin,5
+2025-04-08,Vitamin C,4
+2025-04-09,Paracetamol,7
+2025-04-09,Ibuprofen,2
+2025-04-09,Amoxicillin,2
+2025-04-09,Antasida,3
+2025-04-09,Vitamin C,5
+2025-04-10,Paracetamol,5
+2025-04-10,Ibuprofen,6
+2025-04-10,Amoxicillin,6
+2025-04-10,Vitamin C,2
+2025-04-11,Paracetamol,10
+2025-04-11,Ibuprofen,6
+2025-04-11,Amoxicillin,2
+2025-04-11,Vitamin C,5
+2025-04-12,Paracetamol,4
+2025-04-12,Ibuprofen,5
+2025-04-12,Antasida,1
+2025-04-12,Vitamin C,4
+2025-04-14,Paracetamol,5
+2025-04-14,Amoxicillin,7
+2025-04-15,Paracetamol,8
+2025-04-15,Ibuprofen,11
+2025-04-15,Amoxicillin,1
+2025-04-15,Vitamin C,3
+2025-04-16,Paracetamol,5
+2025-04-16,Ibuprofen,6
+2025-04-16,Amoxicillin,2
+2025-04-16,Antasida,1
+2025-04-16,Vitamin C,2
+2025-04-17,Paracetamol,3
+2025-04-17,Ibuprofen,5
+2025-04-17,Amoxicillin,3
+2025-04-17,Antasida,2
+2025-04-17,Vitamin C,5
+2025-04-18,Paracetamol,10
+2025-04-18,Ibuprofen,4
+2025-04-18,Amoxicillin,2
+2025-04-18,Antasida,1
+2025-04-18,Vitamin C,4
+2025-04-19,Paracetamol,2
+2025-04-19,Ibuprofen,9
+2025-04-19,Amoxicillin,3
+2025-04-19,Antasida,2
+2025-04-19,Vitamin C,1
+2025-04-21,Paracetamol,9
+2025-04-21,Ibuprofen,5
+2025-04-21,Amoxicillin,5
+2025-04-21,Antasida,1
+2025-04-21,Vitamin C,2
+2025-04-22,Paracetamol,4
+2025-04-22,Ibuprofen,5
+2025-04-22,Amoxicillin,2
+2025-04-22,Vitamin C,5
+2025-04-23,Paracetamol,5
+2025-04-23,Ibuprofen,4
+2025-04-23,Amoxicillin,3
+2025-04-24,Paracetamol,7
+2025-04-24,Ibuprofen,6
+2025-04-24,Amoxicillin,1
+2025-04-24,Antasida,1
+2025-04-24,Vitamin C,5
+2025-04-25,Paracetamol,8
+2025-04-25,Ibuprofen,3
+2025-04-25,Amoxicillin,4
+2025-04-25,Antasida,2
+2025-04-25,Vitamin C,4
+2025-04-26,Paracetamol,5
+2025-04-26,Ibuprofen,7
+2025-04-26,Amoxicillin,3
+2025-04-26,Antasida,2
+2025-04-26,Vitamin C,4
+2025-04-28,Paracetamol,9
+2025-04-28,Ibuprofen,8
+2025-04-28,Amoxicillin,2
+2025-04-28,Antasida,4
+2025-04-28,Vitamin C,4
+2025-04-29,Paracetamol,2
+2025-04-29,Ibuprofen,2
+2025-04-29,Amoxicillin,1
+2025-04-29,Antasida,2
+2025-04-29,Vitamin C,4
+2025-04-30,Paracetamol,7
+2025-04-30,Ibuprofen,3
+2025-04-30,Amoxicillin,4
+2025-04-30,Antasida,1
+2025-04-30,Vitamin C,1
+2025-05-01,Paracetamol,6
+2025-05-01,Ibuprofen,7
+2025-05-01,Amoxicillin,2
+2025-05-01,Antasida,1
+2025-05-01,Vitamin C,4
+2025-05-02,Ibuprofen,2
+2025-05-02,Amoxicillin,5
+2025-05-02,Vitamin C,4
+2025-05-03,Paracetamol,4
+2025-05-03,Amoxicillin,1
+2025-05-03,Antasida,1
+2025-05-03,Vitamin C,2
+2025-05-05,Paracetamol,13
+2025-05-05,Ibuprofen,3
+2025-05-05,Amoxicillin,5
+2025-05-05,Antasida,2
+2025-05-05,Vitamin C,2
+2025-05-06,Paracetamol,5
+2025-05-06,Ibuprofen,3
+2025-05-06,Amoxicillin,3
+2025-05-06,Antasida,2
+2025-05-06,Vitamin C,7
+2025-05-07,Paracetamol,8
+2025-05-07,Amoxicillin,3
+2025-05-07,Antasida,3
+2025-05-07,Vitamin C,5
+2025-05-08,Paracetamol,8
+2025-05-08,Amoxicillin,5
+2025-05-08,Antasida,3
+2025-05-08,Vitamin C,3
+2025-05-09,Paracetamol,7
+2025-05-09,Ibuprofen,3
+2025-05-09,Amoxicillin,1
+2025-05-10,Paracetamol,2
+2025-05-10,Ibuprofen,6
+2025-05-10,Vitamin C,7
+2025-05-12,Paracetamol,6
+2025-05-12,Ibuprofen,8
+2025-05-12,Amoxicillin,4
+2025-05-12,Antasida,5
+2025-05-12,Vitamin C,8
+2025-05-13,Paracetamol,6
+2025-05-13,Ibuprofen,4
+2025-05-13,Antasida,1
+2025-05-13,Vitamin C,6
+2025-05-14,Paracetamol,7
+2025-05-14,Ibuprofen,2
+2025-05-14,Amoxicillin,2
+2025-05-14,Vitamin C,3
+2025-05-15,Paracetamol,7
+2025-05-15,Ibuprofen,4
+2025-05-15,Amoxicillin,2
+2025-05-15,Antasida,5
+2025-05-15,Vitamin C,4
+2025-05-16,Paracetamol,6
+2025-05-16,Ibuprofen,8
+2025-05-16,Antasida,3
+2025-05-17,Paracetamol,4
+2025-05-17,Ibuprofen,2
+2025-05-17,Amoxicillin,1
+2025-05-17,Antasida,1
+2025-05-17,Vitamin C,4
+2025-05-19,Paracetamol,10
+2025-05-19,Ibuprofen,3
+2025-05-19,Amoxicillin,4
+2025-05-19,Vitamin C,4
+2025-05-20,Paracetamol,5
+2025-05-20,Ibuprofen,5
+2025-05-20,Amoxicillin,2
+2025-05-20,Antasida,3
+2025-05-21,Paracetamol,8
+2025-05-21,Ibuprofen,6
+2025-05-21,Amoxicillin,3
+2025-05-21,Vitamin C,4
+2025-05-22,Paracetamol,6
+2025-05-22,Ibuprofen,2
+2025-05-22,Amoxicillin,4
+2025-05-22,Antasida,5
+2025-05-22,Vitamin C,3
+2025-05-23,Paracetamol,9
+2025-05-23,Ibuprofen,7
+2025-05-23,Amoxicillin,1
+2025-05-23,Antasida,4
+2025-05-23,Vitamin C,2
+2025-05-24,Paracetamol,8
+2025-05-24,Ibuprofen,2
+2025-05-24,Amoxicillin,1
+2025-05-24,Antasida,1
+2025-05-24,Vitamin C,4
+2025-05-26,Paracetamol,5
+2025-05-26,Ibuprofen,4
+2025-05-26,Amoxicillin,3
+2025-05-26,Antasida,1
+2025-05-26,Vitamin C,3
+2025-05-27,Paracetamol,4
+2025-05-27,Ibuprofen,4
+2025-05-27,Amoxicillin,3
+2025-05-27,Antasida,2
+2025-05-27,Vitamin C,5
+2025-05-28,Paracetamol,12
+2025-05-28,Ibuprofen,4
+2025-05-28,Amoxicillin,3
+2025-05-28,Antasida,1
+2025-05-28,Vitamin C,4
+2025-05-29,Paracetamol,9
+2025-05-29,Ibuprofen,1
+2025-05-29,Amoxicillin,2
+2025-05-29,Antasida,3
+2025-05-29,Vitamin C,3
+2025-05-30,Paracetamol,11
+2025-05-30,Ibuprofen,3
+2025-05-30,Amoxicillin,3
+2025-05-30,Antasida,3
+2025-05-31,Paracetamol,10
+2025-05-31,Ibuprofen,4
+2025-05-31,Amoxicillin,3
+2025-05-31,Antasida,2
+2025-05-31,Vitamin C,2
+2025-06-02,Paracetamol,5
+2025-06-02,Ibuprofen,6
+2025-06-02,Antasida,2
+2025-06-02,Vitamin C,6
+2025-06-03,Paracetamol,10
+2025-06-03,Ibuprofen,5
+2025-06-03,Amoxicillin,2
+2025-06-03,Antasida,5
+2025-06-03,Vitamin C,3
+2025-06-04,Paracetamol,3
+2025-06-04,Ibuprofen,4
+2025-06-04,Antasida,1
+2025-06-04,Vitamin C,3
+2025-06-05,Paracetamol,5
+2025-06-05,Ibuprofen,9
+2025-06-05,Amoxicillin,3
+2025-06-05,Antasida,3
+2025-06-05,Vitamin C,7
+2025-06-06,Paracetamol,4
+2025-06-06,Ibuprofen,7
+2025-06-06,Antasida,3
+2025-06-06,Vitamin C,1
+2025-06-07,Paracetamol,10
+2025-06-07,Ibuprofen,4
+2025-06-07,Antasida,2
+2025-06-07,Vitamin C,4
+2025-06-09,Paracetamol,12
+2025-06-09,Ibuprofen,4
+2025-06-09,Amoxicillin,3
+2025-06-09,Antasida,3
+2025-06-09,Vitamin C,3
+2025-06-10,Paracetamol,6
+2025-06-10,Ibuprofen,4
+2025-06-10,Amoxicillin,3
+2025-06-10,Antasida,2
+2025-06-10,Vitamin C,5
+2025-06-11,Paracetamol,8
+2025-06-11,Ibuprofen,7
+2025-06-11,Amoxicillin,1
+2025-06-11,Vitamin C,3
+2025-06-12,Paracetamol,6
+2025-06-12,Ibuprofen,3
+2025-06-12,Antasida,4
+2025-06-12,Vitamin C,3
+2025-06-13,Paracetamol,6
+2025-06-13,Antasida,5
+2025-06-13,Vitamin C,6
+2025-06-14,Paracetamol,9
+2025-06-14,Ibuprofen,9
+2025-06-14,Amoxicillin,1
+2025-06-14,Antasida,1
+2025-06-14,Vitamin C,1
+2025-06-16,Paracetamol,9
+2025-06-16,Ibuprofen,7
+2025-06-16,Antasida,4
+2025-06-16,Vitamin C,3
+2025-06-17,Paracetamol,5
+2025-06-17,Ibuprofen,9
+2025-06-17,Amoxicillin,4
+2025-06-17,Antasida,4
+2025-06-17,Vitamin C,7
+2025-06-18,Paracetamol,6
+2025-06-18,Antasida,4
+2025-06-19,Ibuprofen,3
+2025-06-19,Amoxicillin,5
+2025-06-19,Antasida,7
+2025-06-19,Vitamin C,6
+2025-06-20,Paracetamol,10
+2025-06-20,Ibuprofen,5
+2025-06-20,Antasida,2
+2025-06-20,Vitamin C,5
+2025-06-21,Paracetamol,8
+2025-06-21,Ibuprofen,3
+2025-06-21,Amoxicillin,1
+2025-06-21,Antasida,3
+2025-06-21,Vitamin C,5
+2025-06-23,Paracetamol,5
+2025-06-23,Ibuprofen,4
+2025-06-23,Amoxicillin,1
+2025-06-23,Antasida,4
+2025-06-23,Vitamin C,5
+2025-06-24,Paracetamol,6
+2025-06-24,Ibuprofen,2
+2025-06-24,Amoxicillin,2
+2025-06-24,Antasida,3
+2025-06-24,Vitamin C,3
+2025-06-25,Paracetamol,4
+2025-06-25,Amoxicillin,2
+2025-06-25,Antasida,2
+2025-06-26,Paracetamol,2
+2025-06-26,Ibuprofen,6
+2025-06-26,Amoxicillin,3
+2025-06-26,Antasida,5
+2025-06-26,Vitamin C,5
+2025-06-27,Paracetamol,13
+2025-06-27,Ibuprofen,6
+2025-06-27,Amoxicillin,2
+2025-06-27,Antasida,6
+2025-06-27,Vitamin C,3
+2025-06-28,Paracetamol,7
+2025-06-28,Ibuprofen,3
+2025-06-28,Amoxicillin,2
+2025-06-28,Antasida,2
+2025-06-30,Paracetamol,5
+2025-06-30,Ibuprofen,3
+2025-06-30,Amoxicillin,2
+2025-06-30,Antasida,3
+2025-06-30,Vitamin C,4
+2025-07-01,Paracetamol,6
+2025-07-01,Antasida,3
+2025-07-01,Vitamin C,4
+2025-07-02,Paracetamol,2
+2025-07-02,Ibuprofen,8
+2025-07-02,Amoxicillin,3
+2025-07-02,Antasida,1
+2025-07-02,Vitamin C,3
+2025-07-03,Paracetamol,6
+2025-07-03,Amoxicillin,1
+2025-07-03,Antasida,3
+2025-07-03,Vitamin C,3
+2025-07-04,Paracetamol,9
+2025-07-04,Ibuprofen,5
+2025-07-04,Vitamin C,8
+2025-07-05,Paracetamol,6
+2025-07-05,Ibuprofen,2
+2025-07-05,Antasida,1
+2025-07-05,Vitamin C,3
+2025-07-07,Paracetamol,4
+2025-07-07,Ibuprofen,7
+2025-07-07,Amoxicillin,3
+2025-07-07,Vitamin C,3
+2025-07-08,Paracetamol,9
+2025-07-08,Ibuprofen,5
+2025-07-08,Amoxicillin,3
+2025-07-08,Antasida,5
+2025-07-08,Vitamin C,2
+2025-07-09,Paracetamol,7
+2025-07-09,Ibuprofen,7
+2025-07-09,Amoxicillin,3
+2025-07-09,Antasida,2
+2025-07-09,Vitamin C,2
+2025-07-10,Paracetamol,11
+2025-07-10,Ibuprofen,3
+2025-07-10,Amoxicillin,2
+2025-07-10,Antasida,3
+2025-07-10,Vitamin C,3
+2025-07-11,Paracetamol,5
+2025-07-11,Ibuprofen,2
+2025-07-11,Amoxicillin,3
+2025-07-12,Paracetamol,3
+2025-07-12,Ibuprofen,7
+2025-07-12,Amoxicillin,1
+2025-07-12,Antasida,3
+2025-07-14,Paracetamol,8
+2025-07-14,Ibuprofen,3
+2025-07-14,Amoxicillin,2
+2025-07-14,Antasida,4
+2025-07-14,Vitamin C,4
+2025-07-15,Paracetamol,10
+2025-07-15,Ibuprofen,5
+2025-07-15,Amoxicillin,2
+2025-07-15,Antasida,2
+2025-07-16,Paracetamol,9
+2025-07-16,Ibuprofen,6
+2025-07-16,Amoxicillin,1
+2025-07-17,Paracetamol,6
+2025-07-17,Ibuprofen,7
+2025-07-17,Amoxicillin,3
+2025-07-17,Antasida,2
+2025-07-17,Vitamin C,4
+2025-07-18,Paracetamol,5
+2025-07-18,Ibuprofen,6
+2025-07-18,Amoxicillin,3
+2025-07-18,Antasida,2
+2025-07-19,Ibuprofen,3
+2025-07-19,Amoxicillin,2
+2025-07-19,Antasida,1
+2025-07-19,Vitamin C,6
+2025-07-21,Paracetamol,10
+2025-07-21,Ibuprofen,7
+2025-07-21,Amoxicillin,4
+2025-07-21,Vitamin C,6
+2025-07-22,Paracetamol,13
+2025-07-22,Ibuprofen,1
+2025-07-22,Amoxicillin,2
+2025-07-22,Antasida,3
+2025-07-22,Vitamin C,4
+2025-07-23,Paracetamol,10
+2025-07-23,Ibuprofen,4
+2025-07-23,Amoxicillin,3
+2025-07-23,Antasida,2
+2025-07-24,Paracetamol,5
+2025-07-24,Ibuprofen,2
+2025-07-24,Antasida,2
+2025-07-24,Vitamin C,2
+2025-07-25,Paracetamol,7
+2025-07-25,Ibuprofen,5
+2025-07-25,Amoxicillin,1
+2025-07-26,Paracetamol,7
+2025-07-26,Ibuprofen,4
+2025-07-26,Amoxicillin,3
+2025-07-26,Antasida,1
+2025-07-26,Vitamin C,5
+2025-07-28,Paracetamol,8
+2025-07-28,Ibuprofen,4
+2025-07-28,Amoxicillin,5
+2025-07-28,Vitamin C,3
+2025-07-29,Paracetamol,13
+2025-07-29,Ibuprofen,4
+2025-07-29,Amoxicillin,2
+2025-07-29,Antasida,6
+2025-07-29,Vitamin C,3
+2025-07-30,Ibuprofen,10
+2025-07-30,Antasida,5
+2025-07-30,Vitamin C,2
+2025-07-31,Paracetamol,7
+2025-07-31,Ibuprofen,4
+2025-07-31,Amoxicillin,2
+2025-07-31,Antasida,1
+2025-07-31,Vitamin C,3
+2025-08-01,Paracetamol,4
+2025-08-01,Amoxicillin,3
+2025-08-01,Vitamin C,5
+2025-08-02,Paracetamol,5
+2025-08-02,Ibuprofen,1
+2025-08-02,Amoxicillin,3
+2025-08-02,Antasida,2
+2025-08-02,Vitamin C,5
+2025-08-04,Paracetamol,8
+2025-08-04,Ibuprofen,8
+2025-08-04,Amoxicillin,4
+2025-08-04,Vitamin C,3
+2025-08-05,Paracetamol,4
+2025-08-05,Ibuprofen,6
+2025-08-05,Amoxicillin,3
+2025-08-05,Antasida,3
+2025-08-05,Vitamin C,1
+2025-08-06,Paracetamol,6
+2025-08-06,Ibuprofen,5
+2025-08-06,Amoxicillin,2
+2025-08-06,Antasida,2
+2025-08-06,Vitamin C,5
+2025-08-07,Paracetamol,10
+2025-08-07,Ibuprofen,9
+2025-08-07,Vitamin C,4
+2025-08-08,Paracetamol,7
+2025-08-08,Ibuprofen,4
+2025-08-08,Antasida,3
+2025-08-08,Vitamin C,5
+2025-08-09,Paracetamol,7
+2025-08-09,Amoxicillin,2
+2025-08-11,Paracetamol,9
+2025-08-11,Vitamin C,3
+2025-08-12,Paracetamol,5
+2025-08-12,Ibuprofen,4
+2025-08-12,Amoxicillin,6
+2025-08-12,Antasida,3
+2025-08-12,Vitamin C,7
+2025-08-13,Paracetamol,4
+2025-08-13,Ibuprofen,6
+2025-08-13,Vitamin C,7
+2025-08-14,Paracetamol,10
+2025-08-14,Ibuprofen,7
+2025-08-14,Antasida,3
+2025-08-15,Paracetamol,11
+2025-08-15,Ibuprofen,6
+2025-08-15,Vitamin C,3
+2025-08-16,Paracetamol,4
+2025-08-16,Ibuprofen,7
+2025-08-16,Antasida,6
+2025-08-16,Vitamin C,4
+2025-08-18,Paracetamol,4
+2025-08-18,Ibuprofen,5
+2025-08-18,Amoxicillin,1
+2025-08-18,Antasida,1
+2025-08-18,Vitamin C,3
+2025-08-19,Paracetamol,6
+2025-08-19,Amoxicillin,4
+2025-08-19,Antasida,2
+2025-08-19,Vitamin C,8
+2025-08-20,Paracetamol,6
+2025-08-20,Ibuprofen,7
+2025-08-20,Amoxicillin,2
+2025-08-20,Antasida,4
+2025-08-21,Paracetamol,8
+2025-08-21,Ibuprofen,4
+2025-08-21,Amoxicillin,2
+2025-08-22,Paracetamol,10
+2025-08-22,Ibuprofen,8
+2025-08-22,Amoxicillin,2
+2025-08-22,Vitamin C,11
+2025-08-23,Paracetamol,4
+2025-08-23,Ibuprofen,2
+2025-08-23,Amoxicillin,1
+2025-08-23,Vitamin C,2
+2025-08-25,Paracetamol,8
+2025-08-25,Ibuprofen,7
+2025-08-25,Amoxicillin,6
+2025-08-25,Antasida,2
+2025-08-25,Vitamin C,3
+2025-08-26,Paracetamol,7
+2025-08-26,Ibuprofen,3
+2025-08-26,Amoxicillin,4
+2025-08-26,Antasida,3
+2025-08-26,Vitamin C,1
+2025-08-27,Paracetamol,15
+2025-08-27,Ibuprofen,8
+2025-08-27,Antasida,3
+2025-08-27,Vitamin C,5
+2025-08-28,Paracetamol,7
+2025-08-28,Ibuprofen,5
+2025-08-28,Antasida,4
+2025-08-28,Vitamin C,5
+2025-08-29,Paracetamol,5
+2025-08-29,Ibuprofen,3
+2025-08-29,Amoxicillin,2
+2025-08-29,Antasida,2
+2025-08-29,Vitamin C,4
+2025-08-30,Paracetamol,7
+2025-08-30,Ibuprofen,2
+2025-08-30,Amoxicillin,2
+2025-08-30,Antasida,3
+2025-08-30,Vitamin C,5
+2025-09-01,Paracetamol,14
+2025-09-01,Ibuprofen,5
+2025-09-01,Amoxicillin,2
+2025-09-01,Antasida,5
+2025-09-01,Vitamin C,7
+2025-09-02,Paracetamol,12
+2025-09-02,Ibuprofen,6
+2025-09-02,Amoxicillin,2
+2025-09-02,Vitamin C,6
+2025-09-03,Paracetamol,7
+2025-09-03,Ibuprofen,7
+2025-09-03,Amoxicillin,3
+2025-09-03,Antasida,6
+2025-09-04,Paracetamol,10
+2025-09-04,Ibuprofen,8
+2025-09-04,Amoxicillin,2
+2025-09-04,Antasida,2
+2025-09-04,Vitamin C,5
+2025-09-05,Paracetamol,13
+2025-09-05,Ibuprofen,4
+2025-09-05,Amoxicillin,4
+2025-09-05,Antasida,2
+2025-09-05,Vitamin C,5
+2025-09-06,Paracetamol,7
+2025-09-06,Ibuprofen,5
+2025-09-06,Amoxicillin,1
+2025-09-06,Antasida,1
+2025-09-08,Paracetamol,8
+2025-09-08,Ibuprofen,7
+2025-09-08,Amoxicillin,6
+2025-09-08,Antasida,3
+2025-09-08,Vitamin C,4
+2025-09-09,Paracetamol,8
+2025-09-09,Ibuprofen,5
+2025-09-09,Amoxicillin,3
+2025-09-09,Antasida,2
+2025-09-09,Vitamin C,5
+2025-09-10,Paracetamol,6
+2025-09-10,Ibuprofen,6
+2025-09-10,Amoxicillin,2
+2025-09-10,Antasida,5
+2025-09-10,Vitamin C,3
+2025-09-11,Paracetamol,10
+2025-09-11,Ibuprofen,5
+2025-09-11,Amoxicillin,3
+2025-09-11,Antasida,1
+2025-09-11,Vitamin C,2
+2025-09-12,Paracetamol,6
+2025-09-12,Ibuprofen,8
+2025-09-12,Antasida,3
+2025-09-12,Vitamin C,3
+2025-09-13,Paracetamol,9
+2025-09-13,Ibuprofen,1
+2025-09-13,Amoxicillin,1
+2025-09-13,Antasida,3
+2025-09-13,Vitamin C,4
+2025-09-15,Paracetamol,4
+2025-09-15,Ibuprofen,7
+2025-09-15,Amoxicillin,4
+2025-09-15,Antasida,3
+2025-09-15,Vitamin C,3
+2025-09-16,Paracetamol,11
+2025-09-16,Ibuprofen,4
+2025-09-16,Antasida,2
+2025-09-16,Vitamin C,7
+2025-09-17,Paracetamol,3
+2025-09-17,Ibuprofen,1
+2025-09-17,Amoxicillin,1
+2025-09-17,Antasida,3
+2025-09-17,Vitamin C,4
+2025-09-18,Paracetamol,9
+2025-09-18,Ibuprofen,6
+2025-09-18,Amoxicillin,2
+2025-09-18,Antasida,3
+2025-09-18,Vitamin C,4
+2025-09-19,Paracetamol,6
+2025-09-19,Antasida,2
+2025-09-19,Vitamin C,6
+2025-09-20,Paracetamol,9
+2025-09-20,Antasida,3
+2025-09-20,Vitamin C,3
+2025-09-22,Paracetamol,7
+2025-09-22,Ibuprofen,7
+2025-09-22,Amoxicillin,5
+2025-09-22,Antasida,3
+2025-09-23,Paracetamol,6
+2025-09-23,Ibuprofen,5
+2025-09-23,Amoxicillin,4
+2025-09-23,Antasida,4
+2025-09-23,Vitamin C,2
+2025-09-24,Paracetamol,9
+2025-09-24,Ibuprofen,4
+2025-09-24,Amoxicillin,4
+2025-09-24,Antasida,1
+2025-09-24,Vitamin C,2
+2025-09-25,Paracetamol,3
+2025-09-25,Ibuprofen,5
+2025-09-25,Amoxicillin,1
+2025-09-25,Antasida,1
+2025-09-25,Vitamin C,5
+2025-09-26,Paracetamol,11
+2025-09-26,Ibuprofen,4
+2025-09-26,Amoxicillin,2
+2025-09-26,Antasida,3
+2025-09-26,Vitamin C,4
+2025-09-27,Paracetamol,5
+2025-09-27,Ibuprofen,4
+2025-09-27,Amoxicillin,3
+2025-09-27,Vitamin C,4
+2025-09-29,Paracetamol,7
+2025-09-29,Ibuprofen,6
+2025-09-29,Amoxicillin,1
+2025-09-29,Antasida,2
+2025-09-29,Vitamin C,4
+2025-09-30,Paracetamol,3
+2025-09-30,Ibuprofen,3
+2025-09-30,Amoxicillin,7
+2025-09-30,Antasida,4
+2025-09-30,Vitamin C,3
+2025-10-01,Paracetamol,10
+2025-10-01,Ibuprofen,6
+2025-10-01,Amoxicillin,5
+2025-10-01,Antasida,3
+2025-10-01,Vitamin C,2
+2025-10-02,Paracetamol,8
+2025-10-02,Ibuprofen,6
+2025-10-02,Amoxicillin,5
+2025-10-02,Antasida,2
+2025-10-02,Vitamin C,4
+2025-10-03,Paracetamol,6
+2025-10-03,Ibuprofen,7
+2025-10-03,Amoxicillin,4
+2025-10-03,Vitamin C,6
+2025-10-04,Paracetamol,2
+2025-10-04,Antasida,3
+2025-10-04,Vitamin C,3
+2025-10-06,Paracetamol,4
+2025-10-06,Ibuprofen,3
+2025-10-06,Amoxicillin,2
+2025-10-06,Antasida,2
+2025-10-06,Vitamin C,4
+2025-10-07,Paracetamol,5
+2025-10-07,Ibuprofen,4
+2025-10-07,Vitamin C,4
+2025-10-08,Paracetamol,8
+2025-10-08,Ibuprofen,4
+2025-10-08,Amoxicillin,3
+2025-10-08,Antasida,2
+2025-10-08,Vitamin C,4
+2025-10-09,Paracetamol,3
+2025-10-09,Ibuprofen,4
+2025-10-09,Amoxicillin,1
+2025-10-09,Antasida,4
+2025-10-09,Vitamin C,6
+2025-10-10,Paracetamol,7
+2025-10-10,Ibuprofen,8
+2025-10-10,Antasida,1
+2025-10-10,Vitamin C,1
+2025-10-11,Paracetamol,4
+2025-10-11,Ibuprofen,4
+2025-10-11,Amoxicillin,4
+2025-10-11,Antasida,1
+2025-10-11,Vitamin C,5
+2025-10-13,Paracetamol,6
+2025-10-13,Ibuprofen,4
+2025-10-13,Amoxicillin,3
+2025-10-13,Antasida,3
+2025-10-13,Vitamin C,1
+2025-10-14,Paracetamol,10
+2025-10-14,Ibuprofen,7
+2025-10-14,Amoxicillin,2
+2025-10-14,Antasida,2
+2025-10-15,Paracetamol,6
+2025-10-15,Ibuprofen,6
+2025-10-15,Amoxicillin,2
+2025-10-15,Vitamin C,3
+2025-10-16,Paracetamol,7
+2025-10-16,Ibuprofen,6
+2025-10-16,Amoxicillin,3
+2025-10-16,Antasida,3
+2025-10-16,Vitamin C,6
+2025-10-17,Paracetamol,1
+2025-10-17,Ibuprofen,5
+2025-10-17,Amoxicillin,1
+2025-10-17,Antasida,3
+2025-10-17,Vitamin C,2
+2025-10-18,Paracetamol,2
+2025-10-18,Ibuprofen,7
+2025-10-18,Vitamin C,3
+2025-10-20,Paracetamol,6
+2025-10-20,Ibuprofen,5
+2025-10-20,Amoxicillin,3
+2025-10-21,Paracetamol,7
+2025-10-21,Ibuprofen,2
+2025-10-21,Amoxicillin,4
+2025-10-21,Antasida,2
+2025-10-21,Vitamin C,1
+2025-10-22,Paracetamol,4
+2025-10-22,Ibuprofen,7
+2025-10-22,Amoxicillin,4
+2025-10-22,Vitamin C,3
+2025-10-23,Paracetamol,6
+2025-10-23,Ibuprofen,4
+2025-10-23,Amoxicillin,7
+2025-10-23,Antasida,3
+2025-10-23,Vitamin C,5
+2025-10-24,Paracetamol,8
+2025-10-24,Ibuprofen,4
+2025-10-24,Amoxicillin,3
+2025-10-24,Antasida,3
+2025-10-24,Vitamin C,4
+2025-10-25,Paracetamol,4
+2025-10-25,Ibuprofen,4
+2025-10-25,Amoxicillin,2
+2025-10-25,Vitamin C,3
+2025-10-27,Paracetamol,7
+2025-10-27,Ibuprofen,5
+2025-10-27,Amoxicillin,1
+2025-10-27,Antasida,2
+2025-10-27,Vitamin C,6
+2025-10-28,Paracetamol,8
+2025-10-28,Antasida,1
+2025-10-28,Vitamin C,7
+2025-10-29,Paracetamol,8
+2025-10-29,Ibuprofen,7
+2025-10-29,Antasida,1
+2025-10-29,Vitamin C,6
+2025-10-30,Paracetamol,4
+2025-10-30,Amoxicillin,3
+2025-10-30,Antasida,5
+2025-10-30,Vitamin C,4
+2025-10-31,Paracetamol,4
+2025-10-31,Ibuprofen,7
+2025-10-31,Antasida,3
+2025-10-31,Vitamin C,3
+2025-11-01,Paracetamol,9
+2025-11-01,Ibuprofen,5
+2025-11-01,Amoxicillin,4
+2025-11-01,Antasida,3
+2025-11-01,Vitamin C,6
+2025-11-03,Paracetamol,14
+2025-11-03,Ibuprofen,11
+2025-11-03,Antasida,3
+2025-11-03,Vitamin C,3
+2025-11-04,Paracetamol,10
+2025-11-04,Ibuprofen,4
+2025-11-04,Antasida,3
+2025-11-04,Vitamin C,5
+2025-11-05,Paracetamol,10
+2025-11-05,Ibuprofen,6
+2025-11-05,Amoxicillin,4
+2025-11-05,Antasida,4
+2025-11-05,Vitamin C,9
+2025-11-06,Paracetamol,10
+2025-11-06,Ibuprofen,5
+2025-11-06,Amoxicillin,3
+2025-11-06,Vitamin C,5
+2025-11-07,Paracetamol,6
+2025-11-07,Ibuprofen,9
+2025-11-07,Amoxicillin,3
+2025-11-07,Antasida,3
+2025-11-07,Vitamin C,6
+2025-11-08,Paracetamol,6
+2025-11-08,Ibuprofen,4
+2025-11-08,Amoxicillin,2
+2025-11-08,Antasida,2
+2025-11-08,Vitamin C,4
+2025-11-10,Paracetamol,6
+2025-11-10,Ibuprofen,10
+2025-11-10,Antasida,1
+2025-11-10,Vitamin C,4
+2025-11-11,Paracetamol,6
+2025-11-11,Antasida,1
+2025-11-11,Vitamin C,5
+2025-11-12,Paracetamol,14
+2025-11-12,Ibuprofen,9
+2025-11-12,Vitamin C,3
+2025-11-13,Paracetamol,19
+2025-11-13,Ibuprofen,6
+2025-11-13,Amoxicillin,3
+2025-11-13,Vitamin C,2
+2025-11-14,Paracetamol,14
+2025-11-14,Ibuprofen,4
+2025-11-14,Antasida,1
+2025-11-14,Vitamin C,7
+2025-11-15,Paracetamol,9
+2025-11-15,Amoxicillin,5
+2025-11-15,Antasida,3
+2025-11-17,Paracetamol,7
+2025-11-17,Ibuprofen,8
+2025-11-17,Amoxicillin,4
+2025-11-17,Antasida,3
+2025-11-17,Vitamin C,5
+2025-11-18,Paracetamol,10
+2025-11-18,Ibuprofen,3
+2025-11-18,Antasida,2
+2025-11-18,Vitamin C,4
+2025-11-19,Paracetamol,6
+2025-11-19,Ibuprofen,3
+2025-11-19,Amoxicillin,4
+2025-11-19,Vitamin C,5
+2025-11-20,Paracetamol,10
+2025-11-20,Ibuprofen,7
+2025-11-20,Amoxicillin,2
+2025-11-20,Antasida,2
+2025-11-20,Vitamin C,7
+2025-11-21,Paracetamol,8
+2025-11-21,Ibuprofen,6
+2025-11-21,Amoxicillin,5
+2025-11-21,Antasida,1
+2025-11-21,Vitamin C,5
+2025-11-22,Paracetamol,6
+2025-11-22,Ibuprofen,4
+2025-11-22,Amoxicillin,4
+2025-11-22,Antasida,1
+2025-11-22,Vitamin C,5
+2025-11-24,Paracetamol,10
+2025-11-24,Ibuprofen,5
+2025-11-24,Amoxicillin,3
+2025-11-24,Vitamin C,6
+2025-11-25,Paracetamol,8
+2025-11-25,Amoxicillin,3
+2025-11-25,Antasida,3
+2025-11-25,Vitamin C,7
+2025-11-26,Paracetamol,9
+2025-11-26,Ibuprofen,4
+2025-11-26,Amoxicillin,3
+2025-11-26,Antasida,1
+2025-11-26,Vitamin C,4
+2025-11-27,Paracetamol,15
+2025-11-27,Ibuprofen,4
+2025-11-27,Amoxicillin,5
+2025-11-27,Vitamin C,5
+2025-11-28,Paracetamol,11
+2025-11-28,Ibuprofen,4
+2025-11-28,Antasida,3
+2025-11-28,Vitamin C,5
+2025-11-29,Paracetamol,5
+2025-11-29,Ibuprofen,2
+2025-11-29,Antasida,3
+2025-11-29,Vitamin C,2
+2025-12-01,Paracetamol,12
+2025-12-01,Ibuprofen,9
+2025-12-01,Amoxicillin,5
+2025-12-01,Antasida,2
+2025-12-01,Vitamin C,7
+2025-12-02,Paracetamol,9
+2025-12-02,Ibuprofen,7
+2025-12-02,Amoxicillin,5
+2025-12-02,Antasida,3
+2025-12-02,Vitamin C,3
+2025-12-03,Paracetamol,8
+2025-12-03,Ibuprofen,5
+2025-12-03,Amoxicillin,6
+2025-12-03,Antasida,1
+2025-12-03,Vitamin C,6
+2025-12-04,Paracetamol,12
+2025-12-04,Ibuprofen,6
+2025-12-04,Amoxicillin,6
+2025-12-04,Antasida,5
+2025-12-04,Vitamin C,4
+2025-12-05,Paracetamol,6
+2025-12-05,Ibuprofen,6
+2025-12-05,Amoxicillin,3
+2025-12-05,Vitamin C,4
+2025-12-06,Ibuprofen,3
+2025-12-06,Amoxicillin,2
+2025-12-06,Vitamin C,5
+2025-12-08,Paracetamol,10
+2025-12-08,Ibuprofen,4
+2025-12-08,Antasida,2
+2025-12-08,Vitamin C,9
+2025-12-09,Paracetamol,6
+2025-12-09,Ibuprofen,5
+2025-12-09,Amoxicillin,8
+2025-12-09,Vitamin C,4
+2025-12-10,Paracetamol,11
+2025-12-10,Ibuprofen,8
+2025-12-10,Amoxicillin,3
+2025-12-10,Vitamin C,8
+2025-12-11,Paracetamol,13
+2025-12-11,Ibuprofen,5
+2025-12-11,Amoxicillin,6
+2025-12-11,Antasida,1
+2025-12-11,Vitamin C,6
+2025-12-12,Paracetamol,8
+2025-12-12,Ibuprofen,6
+2025-12-12,Amoxicillin,2
+2025-12-12,Antasida,1
+2025-12-12,Vitamin C,6
+2025-12-13,Paracetamol,7
+2025-12-13,Ibuprofen,3
+2025-12-13,Amoxicillin,1
+2025-12-13,Antasida,1
+2025-12-13,Vitamin C,7
+2025-12-15,Paracetamol,8
+2025-12-15,Ibuprofen,11
+2025-12-15,Antasida,2
+2025-12-16,Paracetamol,8
+2025-12-16,Ibuprofen,7
+2025-12-16,Amoxicillin,6
+2025-12-16,Antasida,3
+2025-12-16,Vitamin C,5
+2025-12-17,Paracetamol,15
+2025-12-17,Amoxicillin,4
+2025-12-17,Antasida,1
+2025-12-17,Vitamin C,4
+2025-12-18,Paracetamol,13
+2025-12-18,Ibuprofen,3
+2025-12-18,Amoxicillin,2
+2025-12-18,Antasida,2
+2025-12-18,Vitamin C,11
+2025-12-19,Paracetamol,12
+2025-12-19,Ibuprofen,9
+2025-12-19,Amoxicillin,5
+2025-12-19,Vitamin C,6
+2025-12-20,Paracetamol,10
+2025-12-20,Ibuprofen,3
+2025-12-20,Amoxicillin,3
+2025-12-20,Antasida,2
+2025-12-20,Vitamin C,5
+2025-12-22,Paracetamol,15
+2025-12-22,Ibuprofen,4
+2025-12-22,Amoxicillin,3
+2025-12-22,Antasida,2
+2025-12-22,Vitamin C,6
+2025-12-23,Paracetamol,8
+2025-12-23,Ibuprofen,8
+2025-12-23,Amoxicillin,5
+2025-12-23,Antasida,2
+2025-12-24,Paracetamol,11
+2025-12-24,Amoxicillin,6
+2025-12-24,Antasida,5
+2025-12-25,Paracetamol,10
+2025-12-25,Ibuprofen,7
+2025-12-25,Amoxicillin,2
+2025-12-25,Antasida,1
+2025-12-25,Vitamin C,6
+2025-12-26,Paracetamol,6
+2025-12-26,Ibuprofen,5
+2025-12-26,Amoxicillin,3
+2025-12-26,Antasida,2
+2025-12-26,Vitamin C,7
+2025-12-27,Paracetamol,7
+2025-12-27,Ibuprofen,5
+2025-12-27,Amoxicillin,1
+2025-12-27,Vitamin C,4
+2025-12-29,Paracetamol,8
+2025-12-29,Ibuprofen,4
+2025-12-29,Amoxicillin,3
+2025-12-29,Antasida,3
+2025-12-29,Vitamin C,10
+2025-12-30,Paracetamol,8
+2025-12-30,Ibuprofen,6
+2025-12-30,Amoxicillin,5
+2025-12-30,Antasida,2
+2025-12-30,Vitamin C,3
+2025-12-31,Paracetamol,12
+2025-12-31,Ibuprofen,4
+2025-12-31,Amoxicillin,5
+2025-12-31,Antasida,2
